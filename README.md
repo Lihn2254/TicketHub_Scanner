@@ -1,3 +1,3 @@
-# tickethub_scanner
+# TicketHub Scanner
 
 A new Flutter project.
